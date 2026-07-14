@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo de Elegância | Alta Horologia</title>
+    <link rel="icon" type="image/png" href="./img/logo.jpg">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="luxury-clock" id="analog-clock" title="Alta Horologia em Tempo Real">
+                <div class="clock-face">
+                    <div class="mark XII">XII</div>
+                    <div class="mark III">III</div>
+                    <div class="mark VI">VI</div>
+                    <div class="mark IX">IX</div>
+                    <div class="hand hour" id="hour-hand"></div>
+                    <div class="hand minute" id="minute-hand"></div>
+                    <div class="hand second" id="second-hand"></div>
+                    <div class="center-nut"></div>
+                </div>
+            </div>
+            <span class="logo-text">T&E</span>
+        </div>
+        <h1 class="main-title">Tempo de Elegância</h1>
+        <div class="header-controls">
+            <button id="ambient-sound-btn" class="ambient-btn" aria-label="Ativar som do maquinário" title="Ouvir Maquinário">
+                <i class="fas fa-cog"></i>
+            </button>
+            <nav class="nav-menu">
+                <a href="#colecao" class="nav-btn">Coleção</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="reader-bar" id="discreet-reader">
+        <div class="reader-container">
+            <div class="reader-left-group">
+                <span class="reader-title"><i class="fas fa-microphone-alt"></i> Modo Ouvir:</span>
+                <div class="audio-visualizer" id="audio-wave">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="reader-controls">
+                <select id="voice-gender" class="voice-select" aria-label="Escolher Narrador">
+                    <option value="female">Voz Feminina (Letícia)</option>
+                    <option value="male">Voz Masculina (Guilherme)</option>
+                </select>
+                <button id="tts-play-btn" class="tts-btn play" aria-label="Ativar Leitura por Mouse">
+                    <i class="fas fa-volume-up"></i> <span class="btn-text">Ativar Voz</span>
+                </button>
+                <button id="tts-stop-btn" class="tts-btn stop" aria-label="Desativar Leitura por Mouse" disabled>
+                    <i class="fas fa-volume-mute"></i> <span class="btn-text">Desativar</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <section class="slider-container">
+        <div class="slider">
+            <div class="slide active">
+                <img src="./img/relogio1.jpg" alt="Relógio Citizen Promaster Aqualand Duplex. Modelo de mergulho robusto com caixa prata, detalhes em dourado e display digital na parte superior." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Citizen</span>
+                    <h2>Diver Duplex</h2>
+                    <p>O auge da engenharia de mergulho com duplo display digital.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio2.jpg" alt="Relógio Citizen Aqualand Vintage clássico com mostrador esverdeado luminescente, ideal para leituras rápidas sob a água." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Citizen</span>
+                    <h2>Aqualand Vintage</h2>
+                    <p>Clássico colecionável completo e com mostrador de alta visibilidade.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio3.jpg" alt="Relógio Citizen Aqualand com vibrante mostrador cor de laranja de alta saturação, ponteiros pretos e sensor de mergulho lateral." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Citizen</span>
+                    <h2>Aqualand Orange</h2>
+                    <p>Estética desportiva marcante com mostrador laranja de alta saturação.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio4.webp" alt="Relógio Citizen Aqualand modelo JP2000 em aço escovado inoxidável e bracelete metálica clássica." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Citizen</span>
+                    <h2>Aqualand Promaster</h2>
+                    <p>O lendário relógio de mergulho que conquistou os oceanos.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio5.webp" alt="Relógio Citizen Promaster com caixa preta ultra durável de acabamento fosco e detalhes polidos em ouro rosa de dezoito quilates." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Citizen</span>
+                    <h2>Promaster Gold</h2>
+                    <p>Sofisticação robusta com detalhes em ouro e caixa reforçada.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio6.jpg" alt="Relógio Rolex Day-Date fabricado em platina pura, com mostrador exclusivo na cor azul glacial e elegantes números romanos em relevo." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Rolex</span>
+                    <h2>Day-Date Platinum</h2>
+                    <p>O mostrador azul glacial exclusivo das peças mais nobres em platina.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio7.jpg" alt="Relógio Rolex Submariner em ouro amarelo dezoito quilates, com bezel e mostrador verde escovado brilhante de alta raridade." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Rolex</span>
+                    <h2>Submariner Green</h2>
+                    <p>O brilho eterno do ouro combinado com o icónico mostrador verde.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="./img/relogio8.webp" alt="Relógio Rolex Explorer em aço inoxidável especial com mostrador preto limpo e numeração simplificada para máxima legibilidade esportiva." class="readable-img">
+                <div class="slide-overlay"></div>
+                <div class="slide-caption">
+                    <span class="brand-tag">Rolex</span>
+                    <h2>Explorer Black</h2>
+                    <p>Minimalismo robusto concebido para enfrentar as condições mais extremas.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="prev-btn" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+        <button class="next-btn" aria-label="Seguinte"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <main id="colecao" class="gallery-container">
+        <h2 class="section-subtitle">A nossa Coleção Exclusiva</h2>
+        <p class="section-description">Explore o equilíbrio perfeito entre a engenharia de precisão submarina e o requinte da alta horologia suíça.</p>
+        
+        <div class="grid-gallery">
+            
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio1.jpg" alt="Fotografia do Citizen Aqualand Duplex com acabamento em aço inoxidável e duplo visor de dados." class="readable-img">
+                    <span class="card-tag">Destaque</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Citizen Aqualand Duplex</h3>
+                    <p>Equipado com duplo sensor digital de profundidade, bracelete robusto de aço escovado e bezel rotativo unidirecional azul profundo.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio2.jpg" alt="Fotografia em close do mostrador luminoso esverdeado do clássico Aqualand Meia-Lume vintage." class="readable-img">
+                    <span class="card-tag">Vintage</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Citizen Aqualand Meia-Lume</h3>
+                    <p>Clássico com mostrador luminoso de alta performance e sensor de profundidade analógico. Uma verdadeira joia para colecionadores.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio3.jpg" alt="Fotografia artística focando a forte cor laranja do mostrador esportivo Aqualand." class="readable-img">
+                    <span class="card-tag">Desportivo</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Citizen Aqualand Laranja</h3>
+                    <p>O mostrador laranja vibrante garante a melhor legibilidade de dados de mergulho mesmo em águas escuras e profundas.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio4.webp" alt="Foto profissional do design robusto e simétrico do Citizen JP2000 de pulseira metálica." class="readable-img">
+                    <span class="card-tag">Profissional</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Citizen Aqualand JP2000</h3>
+                    <p>O icónico relógio com sensor de profundidade eletrónico na lateral esquerda, caixa em aço inoxidável e bracelete de aço.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio5.webp" alt="Fotografia destacando as bordas e botões dourados contrastando sobre a armação preta fosca do Promaster Gold." class="readable-img">
+                    <span class="card-tag">Premium</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Citizen Promaster Gold</h3>
+                    <p>A união ideal de robustez militar e requinte, destacando os acabamentos em ouro rosa polido sobre a caixa preta fosca.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio6.jpg" alt="Foto em alta resolução exibindo a textura polida da platina e o exclusivo mostrador azulado do Rolex Day Date." class="readable-img">
+                    <span class="card-tag">Exclusivo</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Rolex Day-Date Ice Blue</h3>
+                    <p>Luxo insuperável construído inteiramente em platina com o emblemático mostrador azul glacial e numeração romana elegante.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio7.jpg" alt="Foto detalhada da moldura giratória verde e dos acabamentos brilhantes em ouro amarelo do Rolex Submariner." class="readable-img">
+                    <span class="card-tag">Raridade</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Rolex Submariner Gold</h3>
+                    <p>Fusão espetacular da caixa em ouro amarelo de 18 quilates com o mostrador verde escovado do icónico modelo Submariner.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-box">
+                    <img src="./img/relogio8.webp" alt="Fotografia de estúdio evidenciando o design limpo, robusto e elegante do mostrador escuro do Rolex Explorer." class="readable-img">
+                    <span class="card-tag">Clássico</span>
+                    <div class="card-glass-shine"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Rolex Explorer Black</h3>
+                    <p>Desenhado para expedições, este modelo em aço Oystersteel destaca-se pela simplicidade e legibilidade impecáveis.</p>
+                    <div class="card-footer">
+                        <span class="price">Sob Consulta</span>
+                        <a href="https://wa.me/5500999999999" target="_blank" class="card-action-btn"><i class="fab fa-whatsapp"></i> Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="social-container">
+            <a href="#" class="social-btn fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn tt" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Tempo de Elegância. Alta Horologia, Tradição e Confiança.</p>
+    </footer>
+
+    <a href="https://wa.me/5500999999999" class="whatsapp-float-btn" target="_blank" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
